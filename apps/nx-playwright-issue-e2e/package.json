@@ -1,0 +1,10 @@
+{
+  "name": "@nx-playwright-issue/nx-playwright-issue-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "implicitDependencies": [
+      "@nx-playwright-issue/nx-playwright-issue"
+    ]
+  }
+}
