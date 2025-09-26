@@ -4,10 +4,19 @@
   "files": [],
   "references": [
     {
-      "path": "./apps/nx-playwright-issue-e2e"
+      "path": "./apps/shell-e2e"
     },
     {
-      "path": "./apps/nx-playwright-issue"
+      "path": "./apps/shell"
+    },
+    {
+      "path": "./apps/myremote-e2e"
+    },
+    {
+      "path": "./apps/myremote"
+    },
+    {
+      "path": "./packages/shared/list"
     }
   ]
 }

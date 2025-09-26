@@ -16,6 +16,10 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    "customConditions": ["@nx-playwright-issue/source"]
+    "customConditions": ["@nx-playwright-issue/source"],
+    "baseUrl": ".",
+    "paths": {
+      "myremote/List": ["packages/shared/list/src/index.ts"]
+    }
   }
 }

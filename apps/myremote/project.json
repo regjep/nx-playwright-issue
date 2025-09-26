@@ -1,0 +1,23 @@
+{
+  "name": "myremote",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/myremote/src",
+  "projectType": "application",
+  "tags": [],
+  "targets": {
+    "serve": {
+      "options": {
+        "port": 4201
+      },
+      "dependsOn": ["typecheck", "shell:serve"]
+    },
+    "build": {
+      "dependsOn": ["^build", "typecheck"]
+    },
+    "test": {
+      "options": {
+        "passWithNoTests": true
+      }
+    }
+  }
+}
